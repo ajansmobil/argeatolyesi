@@ -66,6 +66,130 @@
       "yeni": "uzmanlik-alanlari",
       "tarih": "2026-11-08T05:46:05.159Z",
       "kategori": "page"
+    },
+    {
+      "eski": "ar/vr-teknolojileri",
+      "yeni": "yazilim-ve-sistem-entegrasyonu",
+      "tarih": "2026-11-26T22:45:00.000Z",
+      "kategori": "services",
+      "not": "duraklatılmış sayfa, canlıda 404 idi (g-20261126-8f9e)"
+    },
+    {
+      "eski": "veri-bilimi-ve-analitik-hizmetler",
+      "yeni": "yapay-zeka-cozumleri",
+      "tarih": "2026-11-26T22:45:00.000Z",
+      "kategori": "services",
+      "not": "duraklatılmış sayfa, canlıda 404 idi (g-20261126-8f9e)"
+    },
+    {
+      "eski": "siber-guvenlik-egitimleri",
+      "yeni": "siber-guvenlik-ve-uyum",
+      "tarih": "2026-11-26T22:45:00.000Z",
+      "kategori": "services",
+      "not": "duraklatılmış sayfa, canlıda 404 idi (g-20261126-8f9e)"
+    },
+    {
+      "eski": "yazilim-gelistirme",
+      "yeni": "yazilim-ve-sistem-entegrasyonu",
+      "tarih": "2026-11-26T22:45:00.000Z",
+      "kategori": "services",
+      "not": "duraklatılmış sayfa, canlıda 404 idi (g-20261126-8f9e)"
+    },
+    {
+      "eski": "yapay-zeka-egitim",
+      "yeni": "yapay-zeka-cozumleri",
+      "tarih": "2026-11-26T22:45:00.000Z",
+      "kategori": "products",
+      "not": "duraklatılmış sayfa, canlıda 404 idi (g-20261126-8f9e)"
+    },
+    {
+      "eski": "ai-robot-yoentimi",
+      "yeni": "robotik-ve-otonom-sistemler",
+      "tarih": "2026-11-26T22:45:00.000Z",
+      "kategori": "products",
+      "not": "duraklatılmış sayfa, canlıda 404 idi (g-20261126-8f9e)"
+    }
+  ],
+  "redirects": [
+    {
+      "from": "/tr/yapay-zeka-robot-egitimi/",
+      "to": "/tr/orumcek-robot/",
+      "status": 301
+    },
+    {
+      "from": "/tr/endustri-40-cozumleri/",
+      "to": "/tr/temizlik-robotu/",
+      "status": 301
+    },
+    {
+      "from": "/tr/yapay-zeka-egitimleri/",
+      "to": "/tr/hafriyat-robotu/",
+      "status": 301
+    },
+    {
+      "from": "/tr/otomasyon-ve-dijitallesme-danismanligi/",
+      "to": "/tr/kazici-robot/",
+      "status": 301
+    },
+    {
+      "from": "/tr/hizmetlerimiz/",
+      "to": "/tr/robotik-ve-otonom-sistemler/",
+      "status": 301
+    },
+    {
+      "from": "/tr/blog/",
+      "to": "/tr/robotik-ve-otonom-sistemler/",
+      "status": 301
+    },
+    {
+      "from": "/tr/arge-teknoloji/",
+      "to": "/tr/arge-yaklasimi/",
+      "status": 301
+    },
+    {
+      "from": "/tr/robotlar/",
+      "to": "/tr/robotik-ve-otonom-sistemler/",
+      "status": 301
+    },
+    {
+      "from": "/tr/yapay-zeka-isletim-sistemi/",
+      "to": "/tr/robotik-ve-otonom-sistemler/",
+      "status": 301
+    },
+    {
+      "from": "/tr/sektorler/",
+      "to": "/tr/uzmanlik-alanlari/",
+      "status": 301
+    },
+    {
+      "from": "/tr/ar/vr-teknolojileri/",
+      "to": "/tr/yazilim-ve-sistem-entegrasyonu/",
+      "status": 301
+    },
+    {
+      "from": "/tr/veri-bilimi-ve-analitik-hizmetler/",
+      "to": "/tr/yapay-zeka-cozumleri/",
+      "status": 301
+    },
+    {
+      "from": "/tr/siber-guvenlik-egitimleri/",
+      "to": "/tr/siber-guvenlik-ve-uyum/",
+      "status": 301
+    },
+    {
+      "from": "/tr/yazilim-gelistirme/",
+      "to": "/tr/yazilim-ve-sistem-entegrasyonu/",
+      "status": 301
+    },
+    {
+      "from": "/tr/yapay-zeka-egitim/",
+      "to": "/tr/yapay-zeka-cozumleri/",
+      "status": 301
+    },
+    {
+      "from": "/tr/ai-robot-yoentimi/",
+      "to": "/tr/robotik-ve-otonom-sistemler/",
+      "status": 301
     }
   ]
 }

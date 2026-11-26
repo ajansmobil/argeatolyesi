@@ -1,7 +1,7 @@
 {
   "order": false,
   "description": {
-    "tr": "Arge Atölyesi: yapay zekâ ve ileri teknoloji Ar-Ge şirketi. Yapay zekâ, görüntü işleme, lojistik, akıllı tarım, robotik, yazılım, siber güvenlik ve ürün tasarımı alanlarında çözümler."
+    "tr": "Arge Atölyesi; yapay zekâ, görüntü işleme, lojistik, akıllı tarım, robotik, siber güvenlik ve ürün tasarımında çözüm üreten Ar-Ge şirketidir."
   },
   "keyword": {
     "tr": "Arge Atölyesi, yapay zekâ, Ar-Ge şirketi, görüntü işleme, lojistik yapay zekâ, akıllı tarım, robotik, otonom sistemler, siber güvenlik, ISO 27001, ISO 42001, Gaziantep"
@@ -36,5 +36,11 @@
   "colorScheme": "auto",
   "icon": "icon.png",
   "background_color": "#09111A",
-  "og_image": "og/og.webp"
+  "og_image": "og/og.webp",
+  "seo": {
+    "title": {
+      "tr": "Arge Atölyesi | Yapay Zekâ ve Ar-Ge Şirketi"
+    }
+  },
+  "kokSayfa": "icerik"
 }

@@ -1,7 +1,7 @@
 {
   "name": "Arge Atölyesi",
   "short_name": "Arge Atölyes",
-  "description": "Arge Atölyesi: yapay zekâ ve ileri teknoloji Ar-Ge şirketi. Yapay zekâ, görüntü işleme, lojistik, akıllı tarım, robotik, yazılım, siber güvenlik ve ürün tasarımı alanlarında çözümler.",
+  "description": "Arge Atölyesi; yapay zekâ, görüntü işleme, lojistik, akıllı tarım, robotik, siber güvenlik ve ürün tasarımında çözüm üreten Ar-Ge şirketidir.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",

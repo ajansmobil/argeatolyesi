@@ -1,13 +1,13 @@
 # Arge Atölyesi
 
-> Arge Atölyesi: yapay zekâ ve ileri teknoloji Ar-Ge şirketi. Yapay zekâ, görüntü işleme, lojistik, akıllı tarım, robotik, yazılım, siber güvenlik ve ürün tasarımı alanlarında çözümler.
+> Arge Atölyesi; yapay zekâ, görüntü işleme, lojistik, akıllı tarım, robotik, siber güvenlik ve ürün tasarımında çözüm üreten Ar-Ge şirketidir.
 
 ---
 
 ## Arge Atölyesi
 https://argeatolyesi.com/tr/
 
-Arge Atölyesi: yapay zekâ ve ileri teknoloji Ar-Ge şirketi. Yapay zekâ, görüntü işleme, lojistik, akıllı tarım, robotik, yazılım, siber güvenlik ve ürün tasarımı alanlarında çözümler.
+Arge Atölyesi; yapay zekâ, görüntü işleme, lojistik, akıllı tarım, robotik, siber güvenlik ve ürün tasarımında çözüm üreten Ar-Ge şirketidir.
 
 Ar-Ge · Yapay Zekâ · Robotik
 Yapay zekâ ve ileri teknoloji Ar-Ge şirketi
@@ -83,7 +83,7 @@ WhatsApp ile Yazın Uzmanlık Alanları
 ## Uzmanlık Alanları
 https://argeatolyesi.com/tr/uzmanlik-alanlari/
 
-Arge Atölyesi uzmanlık alanları: yapay zekâ, görüntü işleme, lojistik ve depo yapay zekâsı, akıllı tarım, robotik, yazılım entegrasyonu, siber güvenlik ve ürün tasarımı.
+Arge Atölyesi uzmanlık alanları: yapay zekâ, görüntü işleme, lojistik, akıllı tarım, robotik, yazılım, siber güvenlik ve ürün tasarımı.
 
 Uzmanlık Alanları
 Uzmanlık alanlarımız
@@ -95,6 +95,20 @@ Nasıl çalışıyoruz?
 Her alanda aynı yolu izleriz: önce ihtiyacı ve veriyi anlamak için keşif , ardından fikri hızlıca test eden bir prototip , gerçek koşullarda sınırlı bir pilot ve doğrulanan çözümün yaygınlaştırıldığı ölçekleme . Her aşamanın sonunda ne öğrendiğimizi ve bir sonraki adımın neden mantıklı olduğunu yazılı olarak paylaşırız. Ar-Ge yaklaşımımızı ayrıca anlattık.
 Kimler için?
 Üretim ve sanayi işletmeleri, lojistik ve depo operasyonları, tarım yatırımcıları, inşaat ve madencilik, yazılım ve e-ticaret firmaları ile kendi ürününü yapay zekâyla güçlendirmek isteyen ekipler bizimle çalışabilir. Kanada, Almanya ve BAE’deki uluslararası projelerden edindiğimiz deneyimi, yerel ihtiyaçlara uyarlayarak kullanıyoruz.
+Alan sayfalarımız
+Yapay Zekâ Çözümleri
+Görüntü İşleme
+Lojistik ve Depo Yapay Zekâsı
+Akıllı Tarım
+Robotik ve Otonom Sistemler
+Yazılım ve Sistem Entegrasyonu
+Siber Güvenlik ve Uyum
+Ürün Tasarımı ve UX
+Geliştirdiğimiz robotlar
+Yarı İnsansı Örümcek Robot
+Temizlik Robotu
+Hafriyat Robotu
+Kazıcı Robot
 Hangi alanda başlamanız gerektiğinden emin değilseniz WhatsApp ile yazın ya da iletişim formunu kullanın; ihtiyacınıza uygun alanı birlikte belirleyelim.
 Uzmanlık Alanları
 Sekiz alanda Ar-Ge ve çözüm
@@ -132,7 +146,7 @@ WhatsApp ile Yazın Uzmanlık Alanları
 ## Ar-Ge Yaklaşımı
 https://argeatolyesi.com/tr/arge-yaklasimi/
 
-Arge Atölyesi Ar-Ge yaklaşımı: keşif, prototip, pilot ve ölçekleme aşamalarıyla fikri çalışan çözüme dönüştüren düzen; çalışma ilkelerimiz ve teknoloji yığınımız.
+Arge Atölyesi Ar-Ge yaklaşımı: keşif, prototip, pilot ve ölçekleme aşamalarıyla bir fikri sahada çalışan bir ürüne dönüştüren düzen.
 
 Ar-Ge Yaklaşımı
 Ar-Ge yaklaşımımız
@@ -153,6 +167,7 @@ Ortak teknoloji yığınımız
 Uzmanlık alanlarımız farklı olsa da ortak bir araç setimiz var: Python ve Node.js ile servis geliştirme, derin öğrenme ve dil modelleri, görüntü işleme, sensör ve gömülü yazılım, Flutter ile mobil ve web arayüzleri, bulut ve konteyner tabanlı dağıtım. Projeye göre en uygun aracı seçer, gerektiğinde verinin kurum dışına çıkmadığı yerel kurulum yaparız.
 Uluslararası deneyim
 Kanada, Almanya ve BAE’deki uluslararası projelerde çalışmanın getirdiği farklı standart, dil ve beklenti deneyimini de süreçlerimize taşıyoruz. Bu, özellikle uyum, belgeleme ve çok paydaşlı proje yönetiminde işimize yarıyor.
+Şirketimizi, politikalarımızı ve çalışma ilkelerimizi daha yakından tanımak için kurumsal sayfamıza göz atabilirsiniz.
 Bir fikriniz ya da çözülmesi gereken bir sorununuz varsa keşif aşamasından başlayalım: WhatsApp ile yazın ya da iletişim formunu kullanın.
 1
 Adım 1
@@ -208,7 +223,7 @@ WhatsApp ile Yazın Uzmanlık Alanları
 ## İletişim
 https://argeatolyesi.com/tr/iletisim/
 
-Arge Atölyesi iletişim: projenizi form ya da WhatsApp ile bize anlatın; yapay zekâ, görüntü işleme, robotik, akıllı tarım ve diğer uzmanlık alanlarında dönüş yapalım.
+Arge Atölyesi ile iletişime geçin: yapay zekâ, robotik ve yazılım projeleriniz için telefon, WhatsApp ya da iletişim formuyla bize ulaşın.
 
 İletişim
 İletişim Bilgileri
@@ -622,7 +637,7 @@ WhatsApp ile Yazın Uzmanlık Alanları
 ## Yarı İnsansı Örümcek Robot
 https://argeatolyesi.com/tr/orumcek-robot/
 
-Arge Atölyesi yarı insansı örümcek robot: çok bacaklı gövdesi ve modüler yapısıyla insanların giremeyeceği dar, engebeli ve tehlikeli ortamlar için geliştirilen robot ailesi.
+Arge Atölyesi yarı insansı örümcek robot: çok bacaklı, modüler gövdesiyle dar, engebeli ve tehlikeli ortamlar için geliştirilen robot ailesi.
 
 Yarı İnsansı Örümcek Robot
 Yarı İnsansı Örümcek Robot

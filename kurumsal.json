@@ -47,7 +47,10 @@
         ],
         "footer": []
       },
-      "index": 1
+      "index": 1,
+      "title": {
+        "tr": "Misyonumuz | Arge Atölyesi"
+      }
     },
     {
       "id": "vizyon",
@@ -68,7 +71,10 @@
         ],
         "footer": []
       },
-      "index": 2
+      "index": 2,
+      "title": {
+        "tr": "Vizyonumuz | Arge Atölyesi"
+      }
     },
     {
       "id": "kalitepolitikamiz",
