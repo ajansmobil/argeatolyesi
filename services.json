@@ -21,7 +21,7 @@
         "footer": []
       },
       "index": 0,
-      "img": "index.webp",
+      "img": "index.svg",
       "bgimg": ""
     },
     {
@@ -45,7 +45,7 @@
         "footer": []
       },
       "index": 1,
-      "img": "index.webp",
+      "img": "index.svg",
       "bgimg": ""
     },
     {
@@ -69,7 +69,7 @@
         "footer": []
       },
       "index": 2,
-      "img": "index.webp",
+      "img": "index.svg",
       "bgimg": ""
     },
     {
@@ -93,7 +93,7 @@
         "footer": []
       },
       "index": 3,
-      "img": "index.webp",
+      "img": "index.svg",
       "bgimg": ""
     },
     {
@@ -117,7 +117,7 @@
         "footer": []
       },
       "index": 4,
-      "img": "index.webp",
+      "img": "index.svg",
       "bgimg": ""
     },
     {
@@ -141,7 +141,7 @@
         "footer": []
       },
       "index": 5,
-      "img": "index.webp",
+      "img": "index.svg",
       "bgimg": ""
     },
     {
@@ -165,7 +165,7 @@
         "footer": []
       },
       "index": 6,
-      "img": "index.webp",
+      "img": "index.svg",
       "bgimg": ""
     },
     {
@@ -189,7 +189,7 @@
         "footer": []
       },
       "index": 7,
-      "img": "index.webp",
+      "img": "index.svg",
       "bgimg": ""
     },
     {
@@ -204,7 +204,7 @@
         "tr": "Arge Atölyesi yarı insansı örümcek robot: çok bacaklı, modüler gövdesiyle dar, engebeli ve tehlikeli ortamlar için geliştirilen robot ailesi."
       },
       "index": 8,
-      "img": "index.webp",
+      "img": "index.svg",
       "desing": {
         "header": [],
         "body": [
@@ -226,7 +226,7 @@
         "tr": "Arge Atölyesi temizlik robotu: endüstriyel tesisler ve insanın uzun süre kalmasının sakıncalı olduğu ortamlar için modüler, yapay zekâ destekli temizlik robotu."
       },
       "index": 9,
-      "img": "index.webp",
+      "img": "index.svg",
       "bgimg": "",
       "desing": {
         "header": [],
@@ -248,7 +248,7 @@
         "tr": "Arge Atölyesi hafriyat robotu: inşaat ve madencilik gibi sahalarda insan gücünü riske atmadan hafriyat çalışmasını üstlenmek üzere geliştirilen modüler robot."
       },
       "index": 10,
-      "img": "index.webp",
+      "img": "index.svg",
       "bgimg": "",
       "desing": {
         "header": [],
@@ -270,7 +270,7 @@
         "tr": "Arge Atölyesi kazıcı robot: yer altı, dar kazı ve tehlikeli zemin çalışmaları için insanın girmeyeceği yerlerde kazı yapmak üzere geliştirilen modüler robot."
       },
       "index": 11,
-      "img": "index.webp",
+      "img": "index.svg",
       "desing": {
         "header": [],
         "body": [
