@@ -25,7 +25,7 @@
   },
   "desc": {},
   "update": "2026-11-08T05:45:48.011Z",
-  "bgimg": "1.webp",
+  "bgimg": "",
   "desing": {
     "header": [],
     "body": [
@@ -33,5 +33,5 @@
     ],
     "footer": []
   },
-  "bg": "1.webp"
+  "bg": ""
 }

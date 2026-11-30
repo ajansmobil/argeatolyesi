@@ -1350,3 +1350,19 @@ html .swiper-pagination-bullet{width:12px;height:12px}
 html .swiper-pagination-bullets .swiper-pagination-bullet{margin:0 6px !important}
 input[type="checkbox"][name="kvkk"]{width:24px;height:24px;flex:0 0 24px}
 
+
+
+html [class*="textslide-inner"][class*="textslide-hasfront"]{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+html [class*="textslide-hasfront"] [class*="textslide-visual"]{max-width:none;min-height:0}
+html [class*="textslide-hasfront"] [class*="textslide-frontimg"]{max-width:100%;max-height:none}
+
+html [class*="textslide-bg"]{display:none}
+@media (max-width:1024px){
+html [class*="textslider-wrap"] .swiper-container,html [class*="textslider-wrap"] .swiper-slide{height:auto}
+html [class*="textslide-inner"][class*="textslide-hasfront"]{position:relative;inset:auto;min-height:400px;padding-bottom:56px}
+}
+@media (max-width:768px){
+html [class*="textslide-inner"][class*="textslide-hasfront"]{grid-template-columns:minmax(0,1fr);gap:20px;min-height:0}
+html [class*="textslide-hasfront"] [class*="textslide-visual"]{order:-1}
+}
+

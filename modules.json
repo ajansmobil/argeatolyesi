@@ -443,9 +443,10 @@
       "name": "Slider Text",
       "data": [
         {
-          "bg": "hero-ar-ge-atolyesi.webp",
-          "img": "",
-          "layout": "left",
+          "bg": "",
+          "img": "hero-fikirden-calisan-sisteme.svg",
+          "img2": "hero-fikirden-calisan-sisteme.svg",
+          "layout": "right",
           "title": {
             "tr": "Fikirden çalışan sisteme"
           },
@@ -458,9 +459,10 @@
           "link": "uzmanlik-alanlari"
         },
         {
-          "bg": "hero-yapay-zeka-islemci.webp",
-          "img": "",
-          "layout": "left",
+          "bg": "",
+          "img": "hero-yapay-zeka-cozumleri-ag.svg",
+          "img2": "hero-yapay-zeka-cozumleri-ag.svg",
+          "layout": "right",
           "title": {
             "tr": "Yapay zekâ çözümleri"
           },
@@ -473,9 +475,10 @@
           "link": "yapay-zeka-cozumleri"
         },
         {
-          "bg": "hero-endustriyel-otonom.webp",
-          "img": "",
-          "layout": "left",
+          "bg": "",
+          "img": "hero-insanin-giremedigi-yerler.svg",
+          "img2": "hero-insanin-giremedigi-yerler.svg",
+          "layout": "right",
           "title": {
             "tr": "İnsanların giremeyeceği yerlere giren robotlar"
           },
