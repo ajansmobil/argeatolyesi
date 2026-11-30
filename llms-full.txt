@@ -529,6 +529,7 @@ Uygun olduğu sektörler
 E-ticaret ve pazaryeri satıcıları, üretim ve toptan ticaret, lojistik, hizmet işletmeleri ve kurumsal bilgi işlem ekipleri.
 Neden Arge Atölyesi?
 Entegrasyonun işi, sistemler arasında veri taşımaktan fazlasıdır: hatalı durumu yakalamak, tekrar denemek ve izlenebilir kalmak. Bu ayrıntılara baştan önem veriyoruz. Yazdığımız kodun belgesini ve kaynağını teslim ederiz; böylece sistemi ileride siz ya da başka bir ekip rahatça sürdürebilir. Küçük bir entegrasyonla başlayıp ihtiyaç büyüdükçe genişletmek de mümkündür. Güvenlik, yedekleme ve izleme gibi görünmeyen ama kritik başlıkları da kapsamın içinde ele alırız.
+Ar-Ge içermeyen yönetim paneli, sipariş ve teklif takibi gibi işletme yazılımları için aynı ekibin Ajans Mobil özel yazılım sayfasına bakabilirsiniz.
 Birbirine bağlamak istediğiniz sistemleri ve çözmek istediğiniz sorunu bize yazın. WhatsApp ile yazın ya da iletişim formunu kullanın; ihtiyacınızı dinleyip keşif aşamasını birlikte planlayalım.
 Projenizi birlikte konuşalım
 İhtiyacınızı ve sektörünüzü WhatsApp üzerinden yazın; hangi uzmanlık alanında nasıl bir keşifle başlayabileceğimizi birlikte değerlendirelim.
